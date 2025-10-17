@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="JuegoDeTGS">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/JuegoDeTGS.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
